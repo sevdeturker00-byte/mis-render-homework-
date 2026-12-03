@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive CV &amp; Resume Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <main class="layout-grid">
+      <!-- Left Panel: Structured CV -->
+      <section class="cv-card" aria-label="Curriculum Vitae">
+        <div class="cv-topbar">
+          <span id="cv-badge" class="badge">PORTFOLIO</span>
+          <button id="print-btn" class="btn-outline" type="button">Print / PDF</button>
+        </div>
+
+        <header class="cv-header">
+          <h1 id="cv-name">Loading profile...</h1>
+          <p id="cv-headline" class="cv-headline"></p>
+          <div class="cv-meta">
+            <span id="cv-location"></span>
+            <a id="cv-email" href="#"></a>
+          </div>
+          <p id="cv-availability" class="cv-availability"></p>
+          <div id="cv-links" class="cv-links"></div>
+        </header>
+
+        <hr class="divider" />
+
+        <div id="cv-sections" class="cv-sections">
+          <!-- Populated dynamically from /api/cv -->
+        </div>
+      </section>
+
+      <!-- Right Panel: Gemini Resume Assistant -->
+      <aside class="chat-card" aria-label="Resume Assistant">
+        <div class="chat-header">
+          <div class="chat-title-wrap">
+            <div class="chat-title-row">
+              <span class="status-dot" aria-hidden="true"></span>
+              <h2>Resume Assistant</h2>
+            </div>
+            <p class="chat-subtitle">Ask about experience, stack, projects, or education</p>
+          </div>
+          <button id="clear-chat-btn" class="btn-outline btn-sm" type="button">Clear</button>
+        </div>
+
+        <div id="quick-prompts" class="quick-prompts" aria-label="Quick prompts">
+          <!-- Populated dynamically from /api/cv -->
+        </div>
+
+        <div id="chat-messages" class="chat-messages" role="log" aria-live="polite">
+          <!-- Chat bubbles rendered here -->
+        </div>
+
+        <form id="chat-form" class="chat-composer" novalidate>
+          <textarea
+            id="chat-input"
+            rows="2"
+            maxlength="1000"
+            placeholder="Ask a question about the CV..."
+            aria-label="Ask a question about the CV"
+          ></textarea>
+          <div class="composer-footer">
+            <span id="char-counter" class="char-counter">0 / 1000</span>
+            <button id="send-btn" class="btn-primary" type="submit">Send</button>
+          </div>
+        </form>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

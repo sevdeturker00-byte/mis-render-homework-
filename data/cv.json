@@ -1,0 +1,85 @@
+{
+  "badge": "DEMO PROFILE",
+  "name": "Deniz Kaya",
+  "headline": "Management Information Systems Student · Systems & Cloud Enthusiast",
+  "location": "Istanbul, Turkey",
+  "email": "deniz.kaya.demo@example.com",
+  "availability": "Open to 2027 Summer Internships & Junior Software / Cloud / Data Roles",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com" },
+    { "label": "LinkedIn", "url": "https://linkedin.com" }
+  ],
+  "summary": "Management Information Systems undergraduate focused on IT infrastructures, backend web services, cloud deployments, and practical AI integrations. Passionate about building reliable, observable, and clean web applications.",
+  "education": [
+    {
+      "degree": "B.S. in Management Information Systems",
+      "institution": "Boğaziçi University",
+      "location": "Istanbul, Turkey",
+      "period": "2023 – 2027 (Expected)",
+      "gpa": "3.60 / 4.00",
+      "coursework": [
+        "IT Infrastructures (MIS 251)",
+        "Database Management Systems",
+        "Computer Networks",
+        "Web Application Development",
+        "Data Structures & Algorithms"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "IT Infrastructure & Cloud Intern",
+      "organization": "Anatolia Cloud Labs (Demo)",
+      "location": "Istanbul (Hybrid)",
+      "period": "Jun 2026 – Sep 2026",
+      "highlights": [
+        "Containerized 4 internal Python services with reproducible builds, reducing deployment time from 6 minutes to under 90 seconds.",
+        "Configured health-check probes, per-IP rate limiting, and structured JSON logging for public HTTP endpoints.",
+        "Eliminated hard-coded credentials across CI/CD pipelines by enforcing runtime environment variable injection."
+      ]
+    },
+    {
+      "role": "Undergraduate Lab Assistant — IT Infrastructures",
+      "organization": "Department of Management Information Systems",
+      "location": "Istanbul",
+      "period": "Oct 2025 – May 2026",
+      "highlights": [
+        "Assisted 80+ students with TCP/IP diagnostics, DNS troubleshooting, Git workflows, and Linux CLI fundamentals.",
+        "Prepared starter templates for deploying Python web apps to managed PaaS platforms."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Interactive AI-Powered CV & Resume Assistant",
+      "period": "Dec 2026",
+      "description": "Full-stack single-service FastAPI web application serving a structured, print-ready CV alongside a Gemini-powered Q&A assistant deployed on Render PaaS.",
+      "tech": ["Python", "FastAPI", "Google Gemini API", "Render PaaS", "HTML/CSS/JS"],
+      "highlights": [
+        "Implemented request validation, per-IP sliding-window rate limiting, single-turn FAQ caching, and resilient upstream error handling.",
+        "Automated cloud deployment via GitHub auto-deploy with zero hard-coded secrets."
+      ]
+    },
+    {
+      "name": "Campus Network Latency Monitor",
+      "period": "May 2026",
+      "description": "Lightweight Python monitoring tool that tracks DNS resolution and HTTP response times across campus services and exports CSV/JSON reports.",
+      "tech": ["Python", "HTTP/DNS", "SQLite", "Linux"],
+      "highlights": [
+        "Automated scheduled checks and anomaly alerts for slow endpoints."
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": ["Python", "SQL", "JavaScript", "HTML5", "CSS3", "Bash"],
+    "Frameworks & APIs": ["FastAPI", "REST APIs", "Google Gemini API", "Pytest"],
+    "Infrastructure & Tools": ["Git & GitHub", "Render PaaS", "Linux", "Docker", "HTTP/DNS/TLS"],
+    "Spoken Languages": ["Turkish (Native)", "English (Fluent)"]
+  },
+  "quick_prompts": [
+    { "label": "Summarize CV", "prompt": "Give me a concise 3-bullet summary of this candidate's profile." },
+    { "label": "Tech Stack", "prompt": "What programming languages, frameworks, and infrastructure tools does the candidate know?" },
+    { "label": "Projects", "prompt": "Tell me about the key projects and what technologies were used." },
+    { "label": "Availability", "prompt": "What is the candidate's education background and internship/job availability?" }
+  ]
+}
