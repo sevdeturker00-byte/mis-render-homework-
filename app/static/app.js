@@ -116,7 +116,7 @@
     // Summary
     if (cv.summary) {
       const sec = createEl("section", "cv-section");
-      sec.appendChild(createEl("h2", "cv-section-title", "Summary"));
+      sec.appendChild(createEl("h2", "cv-section-title", "Özet"));
       sec.appendChild(createEl("p", "cv-summary", cv.summary));
       els.sections.appendChild(sec);
     }
@@ -124,7 +124,7 @@
     // Experience
     if (Array.isArray(cv.experience) && cv.experience.length) {
       const sec = createEl("section", "cv-section");
-      sec.appendChild(createEl("h2", "cv-section-title", "Experience"));
+      sec.appendChild(createEl("h2", "cv-section-title", "Deneyim"));
 
       cv.experience.forEach((item) => {
         const entry = createEl("article", "entry");
@@ -153,7 +153,7 @@
     // Projects
     if (Array.isArray(cv.projects) && cv.projects.length) {
       const sec = createEl("section", "cv-section");
-      sec.appendChild(createEl("h2", "cv-section-title", "Projects"));
+      sec.appendChild(createEl("h2", "cv-section-title", "Projeler"));
 
       cv.projects.forEach((proj) => {
         const entry = createEl("article", "entry");
@@ -187,7 +187,7 @@
     // Education
     if (Array.isArray(cv.education) && cv.education.length) {
       const sec = createEl("section", "cv-section");
-      sec.appendChild(createEl("h2", "cv-section-title", "Education"));
+      sec.appendChild(createEl("h2", "cv-section-title", "Eğitim"));
 
       cv.education.forEach((edu) => {
         const entry = createEl("article", "entry");
@@ -213,12 +213,34 @@
       els.sections.appendChild(sec);
     }
 
+    // Activities & Community
+    if (Array.isArray(cv.activities) && cv.activities.length) {
+      const sec = createEl("section", "cv-section");
+      sec.appendChild(createEl("h2", "cv-section-title", "Sektör Etkinlikleri & Topluluk"));
+
+      cv.activities.forEach((act) => {
+        const entry = createEl("article", "entry");
+        const head = createEl("div", "entry-head");
+        head.appendChild(createEl("h3", "entry-title", act.name || ""));
+        head.appendChild(createEl("span", "entry-period", act.period || ""));
+        entry.appendChild(head);
+
+        if (act.description) {
+          entry.appendChild(createEl("p", "entry-desc", act.description));
+        }
+
+        sec.appendChild(entry);
+      });
+
+      els.sections.appendChild(sec);
+    }
+
     // Skills
     if (cv.skills && typeof cv.skills === "object") {
       const entries = Object.entries(cv.skills);
       if (entries.length) {
         const sec = createEl("section", "cv-section");
-        sec.appendChild(createEl("h2", "cv-section-title", "Skills"));
+        sec.appendChild(createEl("h2", "cv-section-title", "Teknik Beceriler & Diller"));
         const grid = createEl("div", "skills-grid");
 
         entries.forEach(([category, values]) => {
@@ -289,7 +311,7 @@
     const candidateName = state.cv?.name || "this candidate";
     appendMessage(
       "assistant",
-      `Hello! I am the AI Resume Assistant for ${candidateName}. Ask me about experience, technical skills, projects, or education.`
+      `Merhaba! ${candidateName} için yapay zeka destekli CV asistanıyım. Deneyim, Itera, projeler, teknik beceriler veya eğitim hakkında Türkçe ya da İngilizce soru sorabilirsiniz.`
     );
   }
 

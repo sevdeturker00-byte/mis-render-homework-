@@ -1,85 +1,128 @@
 {
-  "badge": "DEMO PROFILE",
-  "name": "Deniz Kaya",
-  "headline": "Management Information Systems Student · Systems & Cloud Enthusiast",
-  "location": "Istanbul, Turkey",
-  "email": "deniz.kaya.demo@example.com",
-  "availability": "Open to 2027 Summer Internships & Junior Software / Cloud / Data Roles",
+  "badge": "MIS 251 · CV PORTFOLIO",
+  "name": "Fatıma Sevde Türker",
+  "headline": "Yönetim Bilişim Sistemleri Öğrencisi · Kurucu Ortak (Itera)",
+  "location": "İstanbul, Türkiye",
+  "email": "sevde.turker5851@gmail.com",
+  "availability": "Boğaziçi Üniversitesi YBS Öğrencisi · Ürün Yönetimi, Yazılım ve Web Geliştirme Projeleri",
   "links": [
-    { "label": "GitHub", "url": "https://github.com" },
-    { "label": "LinkedIn", "url": "https://linkedin.com" }
+    { "label": "GitHub", "url": "https://github.com/sevdeturker00-byte" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/fat%C4%B1ma-sevde-t%C3%BCrker-911423399/" }
   ],
-  "summary": "Management Information Systems undergraduate focused on IT infrastructures, backend web services, cloud deployments, and practical AI integrations. Passionate about building reliable, observable, and clean web applications.",
+  "summary": "Boğaziçi Üniversitesi Yönetim Bilişim Sistemleri (YBS) lisans öğrencisi ve B2B atık/yan ürün pazaryeri Itera'nın kurucu ortağı. Ürün yönetimi, tam yığın (full-stack) web uygulama geliştirme, gerçek zamanlı veri araçları ve yapay zeka entegrasyonları üzerine çalışmaktadır.",
   "education": [
     {
-      "degree": "B.S. in Management Information Systems",
-      "institution": "Boğaziçi University",
-      "location": "Istanbul, Turkey",
-      "period": "2023 – 2027 (Expected)",
-      "gpa": "3.60 / 4.00",
+      "degree": "Lisans — Yönetim Bilişim Sistemleri (YBS)",
+      "institution": "Boğaziçi Üniversitesi",
+      "location": "İstanbul",
+      "period": "Tahmini Mezuniyet: Haziran 2029",
       "coursework": [
-        "IT Infrastructures (MIS 251)",
-        "Database Management Systems",
-        "Computer Networks",
-        "Web Application Development",
-        "Data Structures & Algorithms"
+        "Web Uygulama Geliştirme (MIS 233)",
+        "Yazılım Mühendisliği",
+        "Nesne Yönelimli Programlama",
+        "Veri Tabanı Yönetimi",
+        "İstatistik"
       ]
+    },
+    {
+      "degree": "Lise Diploması",
+      "institution": "Prof. Dr. Mümtaz Turhan Sosyal Bilimler Lisesi",
+      "location": "İstanbul",
+      "period": "Mezuniyet: 2024"
     }
   ],
   "experience": [
     {
-      "role": "IT Infrastructure & Cloud Intern",
-      "organization": "Anatolia Cloud Labs (Demo)",
-      "location": "Istanbul (Hybrid)",
-      "period": "Jun 2026 – Sep 2026",
+      "role": "Kurucu Ortak & Ürün Yöneticisi",
+      "organization": "Itera (B2B Atık ve Yan Ürün Pazaryeri)",
+      "location": "İstanbul",
+      "period": "Ekim 2026 – Devam Ediyor",
       "highlights": [
-        "Containerized 4 internal Python services with reproducible builds, reducing deployment time from 6 minutes to under 90 seconds.",
-        "Configured health-check probes, per-IP rate limiting, and structured JSON logging for public HTTP endpoints.",
-        "Eliminated hard-coded credentials across CI/CD pipelines by enforcing runtime environment variable injection."
+        "Pazar büyüklüğü analizlerini (TAM-SAM-SOM) gerçekleştirdi ve B2B endüstriyel simbiyoz iş modelini kurguladı.",
+        "İki aşamalı eşleştirme motoru, lisanslı lojistik takibi ve GRI/CSRD emisyon raporlaması içeren platformun arayüz, yazılım ve operasyonel gereksinimlerini planladı.",
+        "Yazılım, regülasyon ve iş geliştirme alanlarından oluşan 5 kişilik ekibin görev dağılımını, proje takibini ve Teknopark/yatırımcı sunumu hazırlıklarını yönetti."
       ]
     },
     {
-      "role": "Undergraduate Lab Assistant — IT Infrastructures",
-      "organization": "Department of Management Information Systems",
-      "location": "Istanbul",
-      "period": "Oct 2025 – May 2026",
+      "role": "Danışman — Bağımsız Akademik Eğitmen & Eğitim Koçu",
+      "organization": "Bağımsız",
+      "location": "İstanbul",
+      "period": "Kasım 2025 – Devam Ediyor",
       "highlights": [
-        "Assisted 80+ students with TCP/IP diagnostics, DNS troubleshooting, Git workflows, and Linux CLI fundamentals.",
-        "Prepared starter templates for deploying Python web apps to managed PaaS platforms."
+        "Birebir koçluk süreçlerinde öğrencilere analitik hedef belirleme, ders takibi ve zaman yönetimi stratejileri oluşturdu; YKS tercih döneminde danışmanlık sağladı."
       ]
     }
   ],
   "projects": [
     {
-      "name": "Interactive AI-Powered CV & Resume Assistant",
-      "period": "Dec 2026",
-      "description": "Full-stack single-service FastAPI web application serving a structured, print-ready CV alongside a Gemini-powered Q&A assistant deployed on Render PaaS.",
-      "tech": ["Python", "FastAPI", "Google Gemini API", "Render PaaS", "HTML/CSS/JS"],
-      "highlights": [
-        "Implemented request validation, per-IP sliding-window rate limiting, single-turn FAQ caching, and resilient upstream error handling.",
-        "Automated cloud deployment via GitHub auto-deploy with zero hard-coded secrets."
-      ]
+      "name": "Grafana Eklentisi — Yazılım Mühendisliği Projesi",
+      "period": "Güz 2026",
+      "description": "Gerçek zamanlı veri akışı (WebSocket), özel veri kaynağı (data source), panel ve yapay zeka yeteneklerini entegre eden özel bir Grafana eklentisi geliştirdi.",
+      "tech": ["Grafana", "TypeScript", "WebSocket", "Custom Data Source", "AI Integration"]
     },
     {
-      "name": "Campus Network Latency Monitor",
-      "period": "May 2026",
-      "description": "Lightweight Python monitoring tool that tracks DNS resolution and HTTP response times across campus services and exports CSV/JSON reports.",
-      "tech": ["Python", "HTTP/DNS", "SQLite", "Linux"],
-      "highlights": [
-        "Automated scheduled checks and anomaly alerts for slow endpoints."
-      ]
+      "name": "Web Uygulama Geliştirme Projeleri — MIS 233",
+      "period": "Ekim – Kasım 2026",
+      "description": "HTML, CSS, JavaScript, TypeScript, React, Deno ve Hono kullanarak etkileşimli kullanıcı doğrulama (Reverse CAPTCHA) arayüzü, görev yöneticisi, Context API tabanlı hesap makinesi ve REST API geliştirdi.",
+      "tech": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Deno", "Hono", "REST API"]
+    }
+  ],
+  "activities": [
+    {
+      "name": "IBC Creator Compact",
+      "period": "Eylül 2026",
+      "description": "Etkinlik kapsamında içerik üreticileri Berk Keklik ve Ruhi Çenet ile röportajlar gerçekleştirdi."
+    },
+    {
+      "name": "Wired Türkiye Lansmanı & Age of Madness Marketing Summit",
+      "period": "Mayıs 2026",
+      "description": "Teknoloji, medya ve pazarlama trendlerine odaklanan sektör etkinliklerine katıldı."
     }
   ],
   "skills": {
-    "Languages": ["Python", "SQL", "JavaScript", "HTML5", "CSS3", "Bash"],
-    "Frameworks & APIs": ["FastAPI", "REST APIs", "Google Gemini API", "Pytest"],
-    "Infrastructure & Tools": ["Git & GitHub", "Render PaaS", "Linux", "Docker", "HTTP/DNS/TLS"],
-    "Spoken Languages": ["Turkish (Native)", "English (Fluent)"]
+    "Programlama & Web": [
+      "Python (OOP, NumPy, Seaborn)",
+      "SQL",
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Deno",
+      "Hono",
+      "HTML",
+      "CSS"
+    ],
+    "Araçlar & Platformlar": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "PyCharm",
+      "Grafana",
+      "Cursor / Cline",
+      "OpenRouter API",
+      "Overleaf (LaTeX)"
+    ],
+    "Diller": [
+      "Türkçe (Anadil)",
+      "İngilizce (İleri)"
+    ]
   },
   "quick_prompts": [
-    { "label": "Summarize CV", "prompt": "Give me a concise 3-bullet summary of this candidate's profile." },
-    { "label": "Tech Stack", "prompt": "What programming languages, frameworks, and infrastructure tools does the candidate know?" },
-    { "label": "Projects", "prompt": "Tell me about the key projects and what technologies were used." },
-    { "label": "Availability", "prompt": "What is the candidate's education background and internship/job availability?" }
+    {
+      "label": "CV Özeti",
+      "prompt": "Fatıma Sevde Türker'in profilini 3 kısa maddede özetler misin?"
+    },
+    {
+      "label": "Itera & Deneyim",
+      "prompt": "Itera girişimindeki rolü ve diğer deneyimleri nelerdir?"
+    },
+    {
+      "label": "Projeler & Stack",
+      "prompt": "Geliştirdiği yazılım projeleri ve kullandığı teknik beceriler nelerdir?"
+    },
+    {
+      "label": "Eğitim & Etkinlikler",
+      "prompt": "Eğitim geçmişi, öne çıkan dersleri ve katıldığı etkinlikler nelerdir?"
+    }
   ]
 }
