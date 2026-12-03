@@ -53,10 +53,10 @@ class Settings:
 
 
 def load_settings() -> Settings:
-    primary_model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+    primary_model = os.getenv("GEMINI_MODEL", "gemini-3.8-flash").strip() or "gemini-3.8-flash"
     raw_fallbacks = os.getenv(
         "GEMINI_FALLBACK_MODELS",
-        "gemini-2.5-flash,gemini-2.0-flash,gemini-flash-latest",
+        "gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3-flash-preview",
     )
     fallback_models = tuple(
         m.strip() for m in raw_fallbacks.split(",") if m.strip() and m.strip() != primary_model

@@ -146,10 +146,10 @@ class GeminiClient:
                         status_code=502,
                     ) from exc
 
-                if response.status_code == 404 and idx < len(candidate_models) - 1:
+                if response.status_code in (404, 503) and idx < len(candidate_models) - 1:
                     last_error = GeminiError(
-                        f"Configured model '{model_name}' was not found.",
-                        status_code=502,
+                        f"Configured model '{model_name}' was temporarily unavailable ({response.status_code}).",
+                        status_code=502 if response.status_code == 404 else 503,
                     )
                     continue
 

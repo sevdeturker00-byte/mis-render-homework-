@@ -16,8 +16,8 @@ from app.main import create_app
 def _make_settings(**overrides: Any) -> Settings:
     defaults: dict[str, Any] = {
         "gemini_api_key": "test-fake-key",
-        "gemini_model": "gemini-2.5-flash",
-        "gemini_fallback_models": ("gemini-2.0-flash",),
+        "gemini_model": "gemini-3.8-flash",
+        "gemini_fallback_models": ("gemini-3.5-flash-lite",),
         "gemini_timeout_seconds": 5.0,
         "cv_path": DATA_DIR / "cv.json",
         "max_body_bytes": 16 * 1024,
@@ -206,7 +206,7 @@ def test_model_fallback_on_404() -> None:
 
         def _handler(req: httpx.Request) -> httpx.Response:
             seen_urls.append(str(req.url))
-            if "gemini-2.5-flash" in str(req.url):
+            if "gemini-3.8-flash" in str(req.url):
                 return httpx.Response(404, json={"error": "not found"})
             return _ok_gemini_response("Fallback reply")
 
@@ -215,7 +215,7 @@ def test_model_fallback_on_404() -> None:
             assert res.status_code == 200
             body = res.json()
             assert body["reply"] == "Fallback reply"
-            assert body["model"] == "gemini-2.0-flash"
+            assert body["model"] == "gemini-3.5-flash-lite"
             assert len(seen_urls) == 2
 
     asyncio.run(run())
