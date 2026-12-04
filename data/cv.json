@@ -6,7 +6,8 @@
   "email": "sevde.turker5851@gmail.com",
   "availability": "Boğaziçi Üniversitesi YBS Öğrencisi · Ürün Yönetimi, Yazılım ve Web Geliştirme Projeleri",
   "links": [
-    { "label": "GitHub", "url": "https://github.com/sevdeturker00-byte" },
+    { "label": "GitHub (Proje Reposu)", "url": "https://github.com/sevdeturker00-byte/mis-render-homework-" },
+    { "label": "GitHub Profili", "url": "https://github.com/sevdeturker00-byte" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/fat%C4%B1ma-sevde-t%C3%BCrker-911423399/" }
   ],
   "summary": "Boğaziçi Üniversitesi Yönetim Bilişim Sistemleri (YBS) lisans öğrencisi ve B2B atık/yan ürün pazaryeri Itera'nın kurucu ortağı. Ürün yönetimi, tam yığın (full-stack) web uygulama geliştirme, gerçek zamanlı veri araçları ve yapay zeka entegrasyonları üzerine çalışmaktadır.",
